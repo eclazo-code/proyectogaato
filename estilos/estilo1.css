@@ -1,0 +1,48 @@
+
+.contenedor {
+    background-color: aquamarine;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    /* Los nombres aquí deben ser idénticos a los de grid-area */
+    grid-template-areas: "titulo titulo titulo"
+                         "menu   menu   menu"
+                         "car1   car2   carr"
+                         "pie    pie    pie";
+}
+
+.tit {
+    background-color: brown;
+    grid-area: titulo; /* Corregido: antes decía 'tit' */
+    padding: 10px;
+}
+
+.menu {
+    background-color: cadetblue;
+    grid-area: menu;
+}
+
+.car1 {
+    background-color: darksalmon;
+    grid-area: car1;
+}
+
+.car2 {
+    background-color: cyan;
+    grid-area: car2;
+}
+
+.carr {
+    background-color: hotpink;
+    grid-area: carr;
+}
+
+.pie { /* Corregido: eliminado el símbolo ¨ */
+    background-color: indianred;
+    grid-area: pie;
+}
+.h5{
+    color: blue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
